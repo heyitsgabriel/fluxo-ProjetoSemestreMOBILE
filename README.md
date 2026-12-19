@@ -17,7 +17,7 @@
 
 ## 📌 Status do Projeto
 
-Esta versão atual é a versão semi-definitiva onde foi implementado todas as atualizações e a partir de agora apenas será feita correções de possíveis erros ou bugs.
+Esta é a última versão do aplicativo, com todas as atualizações implementadas; a partir de agora, apenas correções de possíveis erros ou bugs.
 
 ---
 
