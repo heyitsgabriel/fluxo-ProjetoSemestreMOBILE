@@ -1,33 +1,36 @@
-# Fluxo - Aplicativo de Finanças Pessoais
+# Fluxo — Aplicativo de Finanças Pessoais
 
-Este projeto é uma aplicação mobile desenvolvida com **Ionic** e **Angular**, focada em oferecer uma solução intuitiva e eficiente para o controle financeiro pessoal.
+Aplicativo mobile de controle financeiro pessoal desenvolvido em equipe durante a graduação em **Análise e Desenvolvimento de Sistemas (ADS)** na UNISUAM, com **Ionic**, **Angular** e **Capacitor**.
 
-## 📌 Status do Projeto
-Esta versão atual é um **protótipo de teste** que valida a estrutura de navegação e a integração nativa.
-*   **Página Atual:** Sobre Nós (Institucional).
-*   **Build:** APK gerado com sucesso via Capacitor e Android Studio.
+> **Status:** protótipo em desenvolvimento. A versão atual valida a estrutura de navegação e a integração nativa, com build Android (APK) gerado via Capacitor e Android Studio.
 
-## 🚀 Sobre o Aplicativo
-O **Fluxo** foi idealizado para ajudar usuários a:
-*   Acompanhar despesas diárias de forma simples.
-*   Planejar orçamentos mensais.
-*   Visualizar a saúde financeira através de uma interface moderna e amigável.
+## Sobre o projeto
 
-## 🔌 Integrações (APIs)
-Para fornecer dados precisos e em tempo real, o aplicativo utiliza as seguintes APIs:
-*   **[brapi.dev](https://brapi.dev/)**: Utilizada para consultas de ações, fundos imobiliários e dados do mercado financeiro brasileiro.
-*   **[awesomeAPI](https://docs.awesomeapi.com.br/)**: Utilizada para conversão de moedas, cotações de câmbio e criptomoedas.
+O **Fluxo** foi idealizado para ajudar o usuário a organizar a vida financeira de forma simples e visual:
 
-## 👥 Autores
-Este projeto foi desenvolvido por:
-*   **Gabriel da Silva Rocha**
-*   **Patrick Ribeiro**
-*   **Lucas da Silva de Moura**
+- Acompanhar despesas do dia a dia;
+- Planejar orçamentos mensais;
+- Visualizar a saúde financeira em uma interface moderna e amigável.
 
-## 🛠️ Tecnologias Utilizadas
-*   [Ionic Framework](https://ionicframework.com/)
-*   [Angular](https://angular.io/)
-*   [Capacitor](https://capacitorjs.com/) (Integração Nativa Android/iOS)
+## Integrações planejadas
+
+Para enriquecer a experiência com dados de mercado em tempo real, o projeto prevê integração com:
+
+- **[brapi.dev](https://brapi.dev)** — cotações de ações, fundos imobiliários e dados do mercado financeiro brasileiro;
+- **[AwesomeAPI](https://docs.awesomeapi.com.br)** — conversão de moedas, câmbio e criptomoedas.
+
+## Tecnologias
+
+- [Ionic Framework](https://ionicframework.com) — interface mobile multiplataforma;
+- [Angular](https://angular.io) — estrutura e lógica da aplicação;
+- [Capacitor](https://capacitorjs.com) — integração nativa Android/iOS e geração do APK.
+
+## Autores
+
+- Gabriel da Silva Rocha
+- Patrick Ribeiro
+- Lucas da Silva de Moura
 
 ---
-*Desenvolvido para fins de estudo e validação técnica.*
+
+*Projeto desenvolvido para fins de estudo e validação técnica na UNISUAM.*
