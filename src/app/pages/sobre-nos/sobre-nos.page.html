@@ -1,0 +1,79 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar class="gradient-header">
+    <ion-buttons slot="start">
+      <ion-button (click)="goBack()" class="back-btn">
+        <ion-icon slot="icon-only" name="chevron-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="header-title">Sobre Nós</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="carousel-wrapper">
+
+    <!-- Indicadores de posição -->
+    <div class="dots-container">
+      <span
+        *ngFor="let m of membros; let i = index"
+        class="dot"
+        [class.active]="i === currentIndex">
+      </span>
+    </div>
+
+    <!-- Card do integrante -->
+    <div class="member-card">
+      <!-- Foto do integrante -->
+      <div class="photo-wrapper">
+        <img
+          [src]="membros[currentIndex].foto"
+          [alt]="membros[currentIndex].nome"
+          class="member-photo">
+      </div>
+
+      <!-- Nome -->
+      <h2 class="member-name">{{ membros[currentIndex].nome }}</h2>
+      <p class="member-role">{{ membros[currentIndex].cargo }}</p>
+
+      <!-- Quadro de informações e qualificações -->
+      <div class="info-card">
+        <p class="info-section-label">Sobre</p>
+        <p class="info-description">{{ membros[currentIndex].descricao }}</p>
+
+        <div class="divider"></div>
+
+        <p class="info-section-label">Qualificações</p>
+        <div class="qualifications-list">
+          <div
+            *ngFor="let q of membros[currentIndex].qualificacoes"
+            class="qualification-item">
+            <ion-icon name="checkmark-circle-outline" class="check-icon"></ion-icon>
+            <span>{{ q }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Setas de navegação -->
+    <div class="nav-arrows">
+      <ion-button
+        fill="clear"
+        class="arrow-btn"
+        [disabled]="currentIndex === 0"
+        (click)="anterior()">
+        <ion-icon name="chevron-back-outline"></ion-icon>
+      </ion-button>
+
+      <span class="counter">{{ currentIndex + 1 }} / {{ membros.length }}</span>
+
+      <ion-button
+        fill="clear"
+        class="arrow-btn"
+        [disabled]="currentIndex === membros.length - 1"
+        (click)="proximo()">
+        <ion-icon name="chevron-forward-outline"></ion-icon>
+      </ion-button>
+    </div>
+
+  </div>
+</ion-content>

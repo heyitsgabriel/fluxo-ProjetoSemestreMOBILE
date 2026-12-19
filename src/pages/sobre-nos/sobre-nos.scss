@@ -1,0 +1,191 @@
+.gradient-header {
+  --background: linear-gradient(180deg, #4E5EB3 0%, #6C7CD4 100%);
+  --color: white;
+}
+
+.back-btn {
+  --color: white;
+  --background: transparent;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+}
+
+ion-content {
+  --background: #f5f6fa;
+}
+
+// Wrapper principal do carrossel
+.carousel-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 32px;
+  min-height: 100%;
+}
+
+// Indicadores (bolinhas)
+.dots-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #c5cae9;
+    transition: background 0.3s;
+
+    &.active {
+      background: #4E5EB3;
+      width: 28px;
+      border-radius: 5px;
+    }
+  }
+}
+
+// Card principal do membro
+.member-card {
+  background: white;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 20px 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+// Foto do integrante
+.photo-wrapper {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid #4E5EB3;
+  overflow: hidden;
+  background: #e8eaf6;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 16px rgba(78, 94, 179, 0.2);
+
+  .member-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+// Nome do integrante
+.member-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin: 0 0 4px;
+  text-align: center;
+}
+
+// Cargo/papel
+.member-role {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4E5EB3;
+  margin: 0 0 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+// Quadro de informações
+.info-card {
+  background: #f5f6fa;
+  border-radius: 14px;
+  padding: 16px 18px;
+  width: 100%;
+
+  .info-section-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 8px;
+  }
+
+  .info-description {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 14px 0;
+  }
+
+  .qualifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .qualification-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      .check-icon {
+        font-size: 18px;
+        color: #4E5EB3;
+        flex-shrink: 0;
+      }
+
+      span {
+        font-size: 14px;
+        color: #444;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+// Setas de navegação
+.nav-arrows {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+
+  .arrow-btn {
+    --color: #4E5EB3;
+    --background: white;
+    --border-radius: 50%;
+    --padding-start: 0;
+    --padding-end: 0;
+    width: 48px;
+    height: 48px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    ion-icon {
+      font-size: 22px;
+    }
+
+    &[disabled] {
+      --color: #ccc;
+      box-shadow: none;
+    }
+  }
+
+  .counter {
+    font-size: 15px;
+    font-weight: 600;
+    color: #4E5EB3;
+    min-width: 40px;
+    text-align: center;
+  }
+}
